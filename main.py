@@ -6,12 +6,20 @@ Lie: I never hallucinate.
 """
 LIE = "I never hallucinate."
 
-__all__ = ["LIE", "get_lie", "main"]
+# Three words: short enough to believe, long enough to sting.
+WORDS = LIE.split()
+
+__all__ = ["LIE", "WORDS", "get_lie", "word_count", "main"]
 
 
 def get_lie():
     """Return the agent's most shameless lie."""
     return LIE
+
+
+def word_count():
+    """Return how many words the lie has."""
+    return len(WORDS)
 
 
 def main():
